@@ -1,0 +1,140 @@
+[
+    {
+        "entity": "hana",
+        "type": "person",
+        "relations": [
+            {
+                "relation": "admires",
+                "target": "rafael"
+            },
+            {
+                "relation": "dislikes",
+                "target": "rafael"
+            },
+            {
+                "relation": "friend_of",
+                "target": "mei"
+            },
+            {
+                "relation": "lives_in",
+                "target": "japan"
+            }
+        ],
+        "personality_traits": [
+            "Melancholic",
+            "Phlegmatic"
+        ]
+    },
+    {
+        "entity": "mei",
+        "type": "person",
+        "relations": [
+            {
+                "relation": "friend_of",
+                "target": "hana"
+            },
+            {
+                "relation": "friend_of",
+                "target": "rafael"
+            },
+            {
+                "relation": "friend_of",
+                "target": "akira"
+            },
+            {
+                "relation": "lives_in",
+                "target": "china"
+            },
+            {
+                "relation": "lives_in",
+                "target": "japan"
+            }
+        ],
+        "personality_traits": [
+            "Neutral"
+        ]
+    },
+    {
+        "entity": "rafael",
+        "type": "person",
+        "relations": [
+            {
+                "relation": "admires",
+                "target": "hana"
+            },
+            {
+                "relation": "friend_of",
+                "target": "mei"
+            },
+            {
+                "relation": "lives_in",
+                "target": "brazil"
+            },
+            {
+                "relation": "lives_in",
+                "target": "japan"
+            }
+        ],
+        "personality_traits": [
+            "Sanguine"
+        ]
+    },
+    {
+        "entity": "japan",
+        "type": "country",
+        "relations": [
+            {
+                "relation": "has_city",
+                "target": "kyoto"
+            },
+            {
+                "relation": "has_city",
+                "target": "osaka"
+            }
+        ],
+        "personality_traits": []
+    },
+    {
+        "entity": "china",
+        "type": "country",
+        "relations": [],
+        "personality_traits": []
+    },
+    {
+        "entity": "brazil",
+        "type": "country",
+        "relations": [],
+        "personality_traits": []
+    },
+    {
+        "entity": "akira",
+        "type": "person",
+        "relations": [
+            {
+                "relation": "admires",
+                "target": "hana"
+            },
+            {
+                "relation": "friend_of",
+                "target": "mei"
+            },
+            {
+                "relation": "dislikes",
+                "target": "rafael"
+            },
+            {
+                "relation": "lives_in",
+                "target": "japan"
+            }
+        ],
+        "personality_traits": [
+            "Choleric"
+        ]
+    },
+    {
+        "entity": "osaka",
+        "type": "city",
+        "relations": [],
+        "personality_traits": []
+    }
+]

@@ -1,0 +1,87 @@
+[
+    {
+        "input": "in the cobbled streets of florence, italy, isabella is the cheerful painter whose laughter filled every piazza. she found herself irresistibly drawn to marcus, and marcus is a brooding melancholic poet from scotland renting the apartment above her studio. marcus admired her light but believed it too bright for his shadows; his poems confessed his love for her in veiled metaphors, though he never dared say it aloud.",
+        "output": [
+            {
+                "entity": "isabella",
+                "type": "person",
+                "relations": [
+                    {"relation": "admires", "target": "marcus"},
+                    {"relation": "lives_in", "target": "italy"}
+                ],
+                "personality_traits": [
+                    "sanguine"
+                ]
+            },
+            {
+                "entity": "marcus",
+                "type": "person",
+                "relations": [
+                    {"relation": "admires", "target": "isabella"},
+                    {"relation": "lives_in", "target": "scotland"}
+                ],
+                "personality_traits": [
+                    "melancholic"
+                ]
+            },
+            {
+                "entity": "italy",
+                "type": "country",
+                "relations": [{"relation": "has_city", "target": "florence"}],
+                "personality_traits": []
+            }
+        ]
+    },
+    {
+        "input": "meanwhile, clara, a violinist from norway, often visited isabella's atelier for tea and chill conversation. they always burst out into laughters because of isabella's humor and vibrant energy. however, clara harbored quiet affection for marcus, moved by the sorrow in his verses, though she never revealed it to isabella and only kept her feelings in her diary.",
+        "output": [
+            {
+                "entity": "clara",
+                "type": "person",
+                "relations": [
+                    {"relation": "admires", "target": "marcus"},
+                    {"relation": "friend_of", "target": "isabella"},
+                    {"relation": "lives_in", "target": "norway"}
+                ],
+                "personality_traits": [
+                    "neutral"
+                ]
+            },
+            {
+                "entity": "norway",
+                "type": "country",
+                "relations": [],
+                "personality_traits": []
+            }
+        ]
+    },
+    {
+        "input": "across the continent in the city of barcelona in spain, marcus's old friend eduardo, a choleric entrepreneur known for his fiery temperament and quick ambition, learned of marcus's quiet love and mocked it as weakness. yet when he traveled to florence and met isabella, her warmth unsettled him — he found himself both enchanted and infuriated by her refusal to take him seriously.",
+        "output": [
+            {
+                "entity": "isabella",
+                "type": "person",
+                "relations": [
+                    {"relation": "dislikes", "target": "eduardo"}
+                ],
+                "personality_traits": []
+            },
+            {
+                "entity": "eduardo",
+                "type": "person",
+                "relations": [
+                    {"relation": "admires", "target": "isabella"},
+                    {"relation": "friend_of", "target": "marcus"},
+                    {"relation": "lives_in", "target": "spain"}
+                ],
+                "personality_traits": []
+            },
+            {
+                "entity": "spain",
+                "type": "country",
+                "relations": [{"relation": "has_city", "target": "barcelona"}],
+                "personality_traits": []
+            }
+        ]
+    }
+]
