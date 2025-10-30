@@ -2,8 +2,6 @@
 
 This project explores how **Large Language Models (LLMs)** can reason about relationships and personalities within text by automatically constructing a **Knowledge Graph (KG)**. Entities, their relations, and personality traits are extracted and represented in a structured format for supervised evaluation.
 
----
-
 ## ⚙️ A. Design Choices
 
 ### 1. LLM-Based KG Construction
@@ -38,15 +36,12 @@ Compute:
 ### 5. Visualization
 Optional integration with **Neo4j** for visual graph representation and qualitative inspection.
 
----
-
 ## 💡 B. Insights
 
 1. **LLM Prior Knowledge:** Gemini already internalizes reasoning and personality cues, and was most probably trained with database and graph data, requiring few examples for structured KG output.  
 2. **Coreference Resolution:** Often redundant — Gemini can resolve pronouns contextually.  
 3. **Chunk Size:** Affects accuracy vs. token efficiency. Optimal value found experimentally.  
 
----
 
 ## ⚠️ C. Limitations
 
@@ -56,7 +51,6 @@ Optional integration with **Neo4j** for visual graph representation and qualitat
 4. **Evaluation Flexibility:** Current metrics are supervised; explore unsupervised or embedding-based alternatives.
 5. **Personality Ambiguity:** Traits can be subjective; probabilistic scoring may improve reliability.
 
----
 ## 💻 D. How to Run this Code
 1. Create a python virtual environment and install the packages in `requirements.txt`
 2. Place your input document and ground truths (if applicable) under the test folder
